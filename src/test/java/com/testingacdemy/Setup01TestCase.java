@@ -11,6 +11,18 @@ public class Setup01TestCase {
     @Test
     void setup()
     {
-        System.out.println("This is Setup");
+        System.out.println("Opening browser");
+    }
+
+    @Test
+    void login()
+    {
+        System.out.println("This is Login Test");
+    }
+
+    @Test
+    void teardown()
+    {
+        System.out.println("Closing browser");
     }
 }
